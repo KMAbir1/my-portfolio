@@ -5,26 +5,26 @@ export default function Projects() {
     {
       name: "Weather Project",
       desc: "A responsive weather app built with React & TailwindCSS using real-time API data.",
-      image: "/public/eduard-pretsi-tXP7S07hDaY-unsplash.jpg",
+      image: "/eduard-pretsi-tXP7S07hDaY-unsplash.jpg",
       link: "https://github.com/KMAbir1/WEATHER-APP.git",
     },
     {
       name: "Bodyshop Project",
       desc: "My Bodyshop project built with HTML & TailwindCSS.",
-      image: "/public/eduard-pretsi-tXP7S07hDaY-unsplash.jpg",
+      image: "/eduard-pretsi-tXP7S07hDaY-unsplash.jpg",
       link: "https://kmabir1.github.io/project3/",
     },
     // New Projects
     {
       name: "Grid project",
       desc: "A modern responsive portfolio website built with HTML, CSS, and Framer Motion.",
-      image: "/public/eduard-pretsi-tXP7S07hDaY-unsplash.jpg",
+      image: "/eduard-pretsi-tXP7S07hDaY-unsplash.jpg",
       link: " https://kmabir1.github.io/project0/",
     },
     {
       name: "E-commerce UI",
       desc: "A clean and minimal e-commerce front-end UI design using React & TailwindCSS.",
-      image: "/public/eduard-pretsi-tXP7S07hDaY-unsplash.jpg",
+      image: "/eduard-pretsi-tXP7S07hDaY-unsplash.jpg",
       link: "https://github.com/KMAbir1/e-commerce-project.git",
     },
   ];

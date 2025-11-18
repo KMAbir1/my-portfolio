@@ -20,7 +20,7 @@ export default function Hero() {
       {/* Hero Content */}
       <div className="flex flex-col justify-center items-center mt-24">
         <img
-          src="public/1763362991538.jpg"
+          src="/1763362991538.jpg"
           alt="K.M Abir"
           className="w-40 h-40 rounded-full mb-6 border-4 border-blue-400 object-cover hover:scale-105 transition-transform"
         />
